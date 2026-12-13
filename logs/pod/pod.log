@@ -1,0 +1,13 @@
+== start 2026-12-13T08:30:13Z on x86_64, 32 vCPU, 503 GB
+oai-trial-state.tar.gz: OK
+info: downloading installer
+info: downloading https://releases.lean-lang.org/lean4/v4.34.1/lean-4.34.1-linux.tar.zst
+info: installing /root/.elan/toolchains/leanprover--lean4---v4.34.1
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+Decompressed 8908 file(s)
+Already decompressed 8908 file(s)
+Build completed successfully (2649 jobs).
+check took 26s (should be seconds; a rebuild means traces were not accepted)
+missing modules: 62
+threads 3: rc 1 after 3079s; built 37; errors 3; sorry 0
+error: build failed

@@ -1,0 +1,47 @@
+✔ [12596/12611] Built OAI.NumberTheory.Transcendence.Deep.Relative.ChartModel (646s)
+✔ [12599/12616] Built OAI.NumberTheory.Transcendence.Deep.Relative.Reader (39s)
+✔ [12688/12704] Built OAI.NumberTheory.Transcendence.Deep.Relative.Scan (48s)
+✔ [12689/12704] Built OAI.NumberTheory.Transcendence.Deep.Relative.Match (66s)
+✔ [12690/12704] Built OAI.NumberTheory.Transcendence.Deep.Relative.Lens (58s)
+✔ [12691/12709] Built OAI.NumberTheory.Transcendence.Deep.Relative.Witness (53s)
+✖ [12875/12891] Building OAI.NumberTheory.Transcendence.Deep.Absolute.PPOmegaAction (1299s)
+trace: .> LEAN_PATH=/workspace/oai/trial/.lake/packages/Cli/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/batteries/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/Qq/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/aesop/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/plausible/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/oai/trial/.lake/build/lib/lean /root/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /workspace/oai/trial/OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.lean -o /workspace/oai/trial/.lake/build/lib/lean/OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.olean -i /workspace/oai/trial/.lake/build/lib/lean/OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.ilean -c /workspace/oai/trial/.lake/build/ir/OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.c --setup /workspace/oai/trial/.lake/build/ir/OAI/NumberTheory/Transcendence/Deep/Absolute/PPOmegaAction.setup.json --json
+error: Lean exited with code 137
+✔ [12905/12914] Built OAI.NumberTheory.Transcendence.Geo.Kahler.HodgePolarProof (83s)
+✖ [12911/12923] Building OAI.NumberTheory.Transcendence.Deep.Absolute.PPProjective (1909s)
+trace: .> LEAN_PATH=/workspace/oai/trial/.lake/packages/Cli/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/batteries/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/Qq/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/aesop/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/proofwidgets/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/importGraph/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/LeanSearchClient/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/plausible/.lake/build/lib/lean:/workspace/oai/trial/.lake/packages/mathlib/.lake/build/lib/lean:/workspace/oai/trial/.lake/build/lib/lean /root/.elan/toolchains/leanprover--lean4---v4.34.1/bin/lean /workspace/oai/trial/OAI/NumberTheory/Transcendence/Deep/Absolute/PPProjective.lean -o /workspace/oai/trial/.lake/build/lib/lean/OAI/NumberTheory/Transcendence/Deep/Absolute/PPProjective.olean -i /workspace/oai/trial/.lake/build/lib/lean/OAI/NumberTheory/Transcendence/Deep/Absolute/PPProjective.ilean -c /workspace/oai/trial/.lake/build/ir/OAI/NumberTheory/Transcendence/Deep/Absolute/PPProjective.c --setup /workspace/oai/trial/.lake/build/ir/OAI/NumberTheory/Transcendence/Deep/Absolute/PPProjective.setup.json --json
+error: Lean exited with code 137
+✔ [13075/13085] Built OAI.NumberTheory.Transcendence.MumfordTate.Example.DlogProof (60s)
+✔ [13092/13105] Built OAI.NumberTheory.Transcendence.MumfordTate.Realization.Actual (40s)
+✔ [13113/13127] Built OAI.NumberTheory.Transcendence.MumfordTate.A.ModelKit (40s)
+✔ [13115/13127] Built OAI.NumberTheory.Transcendence.MumfordTate.G.ModelAssembly (43s)
+✔ [13187/13196] Built OAI.NumberTheory.Transcendence.MumfordTate.M.MarkModelApprox (49s)
+✔ [13190/13201] Built OAI.NumberTheory.Transcendence.MumfordTate.M.MarkReaderProof (59s)
+✔ [13215/13226] Built OAI.NumberTheory.Transcendence.MumfordTate.Realization.ArchCompat (44s)
+✔ [13219/13227] Built OAI.NumberTheory.Transcendence.MumfordTate.Realization.ArchTheoryProof (39s)
+✔ [13225/13235] Built OAI.NumberTheory.Transcendence.MumfordTate.Realization.FrameMixed (41s)
+✔ [13316/13330] Built OAI.NumberTheory.Transcendence.Geo.Deligne.MixedLog (1470s)
+✔ [13318/13330] Built OAI.NumberTheory.Transcendence.MumfordTate.CForms.DetectorDetection (40s)
+✔ [13329/13340] Built OAI.NumberTheory.Transcendence.Geo.Deligne.MixedAssembly (44s)
+✔ [13340/13355] Built OAI.NumberTheory.Transcendence.MumfordTate.CForms.KugaAnalytic (48s)
+✔ [13342/13355] Built OAI.NumberTheory.Transcendence.Geo.Katz.Fiber (1108s)
+✔ [13344/13359] Built OAI.NumberTheory.Transcendence.MixedTate.Modular.RationalForm (43s)
+✔ [13346/13360] Built OAI.NumberTheory.Transcendence.MumfordTate.CForms.KugaReady (43s)
+✔ [13351/13361] Built OAI.NumberTheory.Transcendence.Geo.Katz.Center (47s)
+✔ [13352/13362] Built OAI.NumberTheory.Transcendence.MixedTate.Modular.CuspHodge (49s)
+✔ [13354/13363] Built OAI.NumberTheory.Transcendence.MumfordTate.CForms.DetectorDetectionProof (47s)
+✔ [13367/13376] Built OAI.NumberTheory.Transcendence.MumfordTate.CForms.KugaKSAssembly (45s)
+✔ [13512/13525] Built OAI.NumberTheory.Transcendence.Geo.Katz.GAGA (47s)
+✔ [13579/13591] Built OAI.NumberTheory.Transcendence.MixedTate.CombinedInput (47s)
+✔ [14891/14907] Built OAI.NumberTheory.Transcendence.Geo.Katz.Conclusion (44s)
+✔ [14899/14907] Built OAI.NumberTheory.Transcendence.MumfordTate.Spec.Actual (41s)
+✔ [14900/14907] Built OAI.NumberTheory.Transcendence.MumfordTate.Spec.Statement (40s)
+✔ [14901/14907] Built OAI.NumberTheory.Transcendence.MumfordTate.Spec.General (40s)
+✔ [14902/14907] Built OAI.NumberTheory.Transcendence.Schanuel.PolynomialGap.Index (55s)
+✔ [14903/14907] Built OAI.NumberTheory.Transcendence.Schanuel.Orbit.IntegerBounds (58s)
+✔ [14904/14907] Built OAI.NumberTheory.Transcendence.Schanuel.Orbit.Comparison (58s)
+✔ [14905/14907] Built OAI.NumberTheory.Transcendence.Schanuel.Orbit.Lehmer (41s)
+Some required targets logged failures:
+- OAI.NumberTheory.Transcendence.Deep.Absolute.PPOmegaAction
+- OAI.NumberTheory.Transcendence.Deep.Absolute.PPProjective
+error: build failed

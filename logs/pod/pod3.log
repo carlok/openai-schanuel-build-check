@@ -1,0 +1,17 @@
+== stage 3 start 2026-12-13T11:09:59Z on x86_64, 32 vCPU, cgroup 256 GB
+info: downloading installer
+info: downloading https://releases.lean-lang.org/lean4/v4.34.1/lean-4.34.1-linux.tar.zst
+info: installing /root/.elan/toolchains/leanprover--lean4---v4.34.1
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+PPOmegaAction alone: rc 0 after 6116s
+full target: rc 0 after 1554s; built 23; errors 0; sorry 0
+join rc 0
+```
+open Lean.Parser.Tactic in
+  `(tactic| push $cfg:optConfig Not $[$loc]?)
+```
+OAI.NumberTheory.Transcendence.schanuel : ∀ (n : ℕ) (z : Fin n → ℂ),
+  LinearIndependent ℚ z → ↑n ≤ Algebra.trdeg ℚ ↥(IntermediateField.adjoin ℚ (Set.range z ∪ Set.range (Complex.exp ∘ z)))
+'OAI.NumberTheory.Transcendence.schanuel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'diaz_conjecture' depends on axioms: [propext, Classical.choice, Quot.sound]
+== stage 3 end 2026-12-13T13:26:41Z rc 0
